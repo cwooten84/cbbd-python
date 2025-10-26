@@ -1,0 +1,32 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# CFBD API (using local package)
+# Install via: pip install -e ..
+
+# Web framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Database
+sqlite3
+
+# LLM APIs
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Data visualization
+matplotlib>=3.7.0
+plotly>=5.18.0
+seaborn>=0.13.0
+
+# Utilities
+requests>=2.31.0
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
